@@ -77,5 +77,5 @@ Inside the CAD, **Save** puts the block in the drawing. Standalone, **Save** wri
 
 - This app has no rear view, no stacked view and no zoom buttons. Use Panel Buddy for them.
 - This app does not limit a patchbay to patchbay jacks.
-- The rack ear screws are drawn slotted. This is a drawing defect.
+- The page draws slotted rack ear screws. This is a drawing defect.
 - The drawing is 2D.
